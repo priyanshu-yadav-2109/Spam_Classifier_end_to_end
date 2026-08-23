@@ -6,6 +6,7 @@ from nltk.stem.porter import PorterStemmer
 from nltk.corpus import stopwords
 import string
 import nltk
+
 nltk.download('stopwords')
 nltk.download('punkt')
 
@@ -30,6 +31,8 @@ file_handler.setFormatter(formatter)
 
 logger.addHandler(console_handler)
 logger.addHandler(file_handler)
+
+
 
 def transform_text(text):
     """
